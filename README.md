@@ -6,15 +6,15 @@ I'm a Software Engineering undergraduate in Colombo, Sri Lanka, with 12 months o
 
 [Explore my portfolio](https://ominduvivandith.netlify.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/omindu-vivandith-56b63b2b5/)
 
-## Start with these projects
+## Selected work
 
-For a technical review, start with **TicketingSystem** to inspect Java concurrency and the Spring Boot backend. Open the portfolio first for project context and the broader experience overview.
+For public code, explore my portfolio and the linked MediPass contributions. MySLT Dashboard was internship work; its source is private.
 
 | Project | What to look at |
 | --- | --- |
 | [Developer portfolio](https://github.com/Omindu1015/Portfolio) | A Next.js and TypeScript site presenting my experience and project case studies. [View the site](https://ominduvivandith.netlify.app/). |
-| [TicketingSystem](https://github.com/Omindu1015/TicketingSystem) | A Java and Spring Boot ticketing coursework project with a React interface, vendor/customer concurrency, and WebSocket log updates. |
-| [Note-App](https://github.com/Omindu1015/Note-App) | A React, Express, and MongoDB application with note CRUD endpoints and Redis-backed rate limiting. |
+| MySLT Dashboard (private internship work) | Contributed to dashboard features at Sri Lanka Telecom using React, Next.js, Node.js, Express.js, MongoDB, and REST APIs. The source code is not public. |
+| [MediPass](https://github.com/KavindiAttigala/MediPass-Backend) (team academic project) | A healthcare application with a Spring Boot backend and React Native app. My merged backend contributions are linked below. |
 
 ## Team contributions
 
@@ -29,7 +29,7 @@ I contributed to the Spring Boot backend of **MediPass**, a team healthcare appl
 - **BEng (Hons) Software Engineering, 2023–2027.** Studying at Informatics Institute of Technology, affiliated with the University of Westminster.
 - **Final-year research, ongoing as of December 2026.** Investigating business survival and location suitability using GIS, machine learning, historical business registration data, and geospatial data.
 
-The portfolio repository was last updated in December 2026. The projects above include coursework and personal work.
+The portfolio repository was last updated in December 2026. The work above includes personal, internship, and academic team projects.
 
 ## Technical focus
 

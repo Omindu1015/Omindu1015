@@ -1,27 +1,46 @@
-# 💫 About Me:
-💻 Software Engineering Undergraduate <br>🚀 Passionate about Web & Mobile App Development<br>🌱 Always learning & building<br>🧠 Strong problem-solving, teamwork, and time management skills
+# Omindu Vivandith
 
+I build web interfaces and APIs with React, TypeScript, Node.js, and Java.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ominduviva840) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/omi_du) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/omindu-vivandith-56b63b2b5) 
+I'm a Software Engineering undergraduate in Colombo, Sri Lanka, with 12 months of full-stack internship experience at Sri Lanka Telecom. I'm interested in junior software engineering and full-stack roles in Sri Lanka and international remote teams that hire here.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=omindu1015&theme=react&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=omindu1015&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=omindu1015&theme=react&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+[Explore my portfolio](https://ominduvivandith.netlify.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/omindu-vivandith-56b63b2b5/)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Start with these projects
 
----
-[![](https://visitcount.itsvg.in/api?id=omindu1015&icon=0&color=0)](https://visitcount.itsvg.in)
+For a technical review, start with **TicketingSystem** to inspect Java concurrency and the Spring Boot backend. Open the portfolio first for project context and the broader experience overview.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omindu1015/Omindu1015/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Omindu1015/Omindu1015/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Omindu1015/Omindu1015/output/pacman-contribution-graph.svg">
-</picture>
+| Project | What to look at |
+| --- | --- |
+| [Developer portfolio](https://github.com/Omindu1015/Portfolio) | A Next.js and TypeScript site presenting my experience and project case studies. [View the site](https://ominduvivandith.netlify.app/). |
+| [TicketingSystem](https://github.com/Omindu1015/TicketingSystem) | A Java and Spring Boot ticketing coursework project with a React interface, vendor/customer concurrency, and WebSocket log updates. |
+| [Note-App](https://github.com/Omindu1015/Note-App) | A React, Express, and MongoDB application with note CRUD endpoints and Redis-backed rate limiting. |
 
+## Team contributions
 
+I contributed to the Spring Boot backend of **MediPass**, a team healthcare application. These merged pull requests show my work in context.
+
+- [Vaccination and blood-donation changes, PR #72](https://github.com/KavindiAttigala/MediPass-Backend/pull/72) — updates across controllers, models, repositories, and services, merged in March 2025.
+- [Service test files, PR #130](https://github.com/KavindiAttigala/MediPass-Backend/pull/130) — added JUnit and Mockito tests for blood-donation and vaccination services, merged in April 2025.
+
+## Experience and study
+
+- **Sri Lanka Telecom — Full-Stack Developer Intern, July 2025–July 2026.** Built features for the MySLT Dashboard and Digital Queue Platform, integrated REST APIs, tested responses with Postman, and debugged issues with developers and QA. Also developed a desktop queue-management system using Python and PyQt.
+- **BEng (Hons) Software Engineering, 2023–2027.** Studying at Informatics Institute of Technology, affiliated with the University of Westminster.
+- **Final-year research, ongoing as of December 2026.** Investigating business survival and location suitability using GIS, machine learning, historical business registration data, and geospatial data.
+
+The portfolio repository was last updated in December 2026. The projects above include coursework and personal work.
+
+## Technical focus
+
+**Web and APIs** — JavaScript, TypeScript, React, Next.js, Node.js, Express.js, Java, Spring Boot, REST APIs.
+
+**Data and tools** — MongoDB, MySQL, Git, GitHub, Postman.
+
+I've also worked with React Native, Python, PyQt, Docker, and Bitbucket, alongside object-oriented programming and Agile development.
+
+## Get in touch
+
+For software engineering opportunities, [message me on LinkedIn](https://www.linkedin.com/in/omindu-vivandith-56b63b2b5/). My [portfolio](https://ominduvivandith.netlify.app/) has more detail about my projects and contributions.
+
+<!-- Owner: Omindu Vivandith. Last reviewed: 2026-12-25. Review after a role change, graduation, research milestone, substantial project release, or new job search. Update the dated research status when reviewing. -->
